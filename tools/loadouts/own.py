@@ -76,7 +76,11 @@ def weapon_of(guns, prefix, label):
     k = norm(label)
     hit = [g for g in guns if norm(g) and norm(g) in k]
     if hit: return max(hit, key=lambda g: len(norm(g)))
-    hit = [a for a in ALIAS if a in k]
+    # An alias must be whole words of the label ("Lever Action", "qbz95"), never part of one:
+    # "Survival" is not a Val, "rainbow" not a bow.
+    w = re.findall(r'[a-z]+|[0-9]+', (label or '').lower())
+    spans = {''.join(w[i:j]) for i in range(len(w)) for j in range(i + 1, len(w) + 1)}
+    hit = [a for a in ALIAS if a in spans]
     return ALIAS[max(hit, key=len)] if hit else None
 
 
