@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-12-01",
  "sources": {
   "leissik": {
    "name": "Leissik's build doc",
@@ -1063,7 +1063,7 @@
    "added": null,
    "note": "",
    "tags": [],
-   "pos": 30
+   "pos": 31
   },
   {
    "weapon": "AR-57",
@@ -1557,7 +1557,7 @@
    "added": null,
    "note": "LONG ASH",
    "tags": [],
-   "pos": 37
+   "pos": 38
   },
   {
    "weapon": "ASh-12",
@@ -1924,7 +1924,7 @@
    "added": null,
    "note": "",
    "tags": [],
-   "pos": 40
+   "pos": 41
   },
   {
    "weapon": "AWM",
@@ -2240,7 +2240,7 @@
    "added": null,
    "note": "cl-19",
    "tags": [],
-   "pos": 34
+   "pos": 35
   },
   {
    "weapon": "CI-19",
@@ -2420,7 +2420,7 @@
    "added": null,
    "note": "MAG",
    "tags": [],
-   "pos": 45
+   "pos": 46
   },
   {
    "weapon": "Compound Bow",
@@ -2494,7 +2494,7 @@
    "added": null,
    "note": "DONG",
    "tags": [],
-   "pos": 33
+   "pos": 34
   },
   {
    "weapon": "FS-12",
@@ -2915,7 +2915,7 @@
    "added": null,
    "note": "",
    "tags": [],
-   "pos": 38
+   "pos": 39
   },
   {
    "weapon": "K416",
@@ -4119,12 +4119,24 @@
    "mode": "operations",
    "creator": "minda",
    "source": "minda",
+   "code": "M249 Light Machine Gun-Operations (Extraction Mode)-6M3LQCC088K38R05C0LGG",
+   "url": "https://docs.google.com/spreadsheets/d/1BTNGwW3vGDMvrmIsd6Sf4RS0rI_gbyK_jBvnV00xDHY/edit",
+   "added": null,
+   "note": "",
+   "tags": [],
+   "pos": 29
+  },
+  {
+   "weapon": "M249",
+   "mode": "operations",
+   "creator": "minda",
+   "source": "minda",
    "code": "M249 Light Machine Gun-Operations-6JQJAF0088K38R05C0LGG",
    "url": "https://docs.google.com/spreadsheets/d/1BTNGwW3vGDMvrmIsd6Sf4RS0rI_gbyK_jBvnV00xDHY/edit",
    "added": null,
    "note": "SPECIAL",
    "tags": [],
-   "pos": 31
+   "pos": 32
   },
   {
    "weapon": "M249",
@@ -4544,7 +4556,7 @@
    "added": null,
    "note": "",
    "tags": [],
-   "pos": 36
+   "pos": 37
   },
   {
    "weapon": "M4A1",
@@ -4886,7 +4898,7 @@
    "added": null,
    "note": "",
    "tags": [],
-   "pos": 29
+   "pos": 30
   },
   {
    "weapon": "M7",
@@ -5406,7 +5418,7 @@
    "added": null,
    "note": "",
    "tags": [],
-   "pos": 32
+   "pos": 33
   },
   {
    "weapon": "MCX LT",
@@ -6098,7 +6110,7 @@
    "added": null,
    "note": "",
    "tags": [],
-   "pos": 39
+   "pos": 40
   },
   {
    "weapon": "MK47",
@@ -6456,7 +6468,7 @@
    "added": null,
    "note": "SPECIAL",
    "tags": [],
-   "pos": 35
+   "pos": 36
   },
   {
    "weapon": "MP7",
@@ -7138,7 +7150,7 @@
    "added": null,
    "note": "",
    "tags": [],
-   "pos": 43
+   "pos": 44
   },
   {
    "weapon": "PTR-32",
@@ -7338,7 +7350,7 @@
    "added": null,
    "note": "RIP",
    "tags": [],
-   "pos": 46
+   "pos": 47
   },
   {
    "weapon": "QCQ171",
@@ -7879,7 +7891,7 @@
    "added": null,
    "note": "2X",
    "tags": [],
-   "pos": 41
+   "pos": 42
   },
   {
    "weapon": "RM277",
@@ -7891,7 +7903,7 @@
    "added": null,
    "note": "1X",
    "tags": [],
-   "pos": 42
+   "pos": 43
   },
   {
    "weapon": "RM277",
@@ -9052,7 +9064,7 @@
    "added": null,
    "note": "",
    "tags": [],
-   "pos": 44
+   "pos": 45
   },
   {
    "weapon": "SVCH",
