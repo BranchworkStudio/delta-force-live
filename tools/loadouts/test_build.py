@@ -128,17 +128,15 @@ class Build(unittest.TestCase):
         self.assertEqual(self.status(), 'unchanged')
         self.assertEqual(open(self.out, 'rb').read(), before)
 
-    @unittest.expectedFailure
-    def test_bug_an_unchanged_morning_still_rewrites_the_meta_file(self):
-        # BUG (audit 2026-12-01 #5): write_meta stamps a new `built` on 'unchanged', so the
-        # workflow commits and redeploys every day although its comment says a quiet morning
-        # makes no commit.
+    def test_an_unchanged_morning_still_stamps_the_meta_file(self):
+        # On purpose: admin.js warns of a missed run when `built` is over 30 h old, so a quiet
+        # morning must still move it (and so still makes one small commit).
         self.page('alpha', 0, 10); self.page('beta', 100, 10)
         self.run_build(); self.run_build()
         before = open(self.meta, 'rb').read()
         time.sleep(1.1)
         self.run_build()
-        self.assertEqual(open(self.meta, 'rb').read(), before)
+        self.assertNotEqual(open(self.meta, 'rb').read(), before)
 
     def test_nothing_parsed_and_no_old_file_is_refused(self):
         r = self.run_build()

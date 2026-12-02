@@ -5,9 +5,10 @@
 # honest — a build a creator changed yesterday is on the page the next day, without anyone
 # remembering to run anything.
 #
-# It commits only when the builds actually changed. build.py keeps the previous `updated` date
-# when it reads the same pages and finds the same thing, so a quiet morning produces no commit
-# and the tab does not claim to have been updated when it was not. It also refuses to write a
+# build.py keeps the previous `updated` date when it reads the same pages and finds the same
+# thing, so the tab does not claim to have been updated when it was not. A quiet morning still
+# makes one small commit: loadouts-meta.json gets a new `built`, on purpose, because the admin
+# page's "missed a run" warning reads it. It also refuses to write a
 # file that lost a third of its builds — an unattended job that can quietly empty the page is
 # worse than one that fails.
 name: Loadouts
