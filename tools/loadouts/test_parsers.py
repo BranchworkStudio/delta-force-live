@@ -21,15 +21,13 @@ class Price(unittest.TestCase):
         for text in ('', None, 'beam', '800kg', '5km', '1500'):
             self.assertIsNone(own.price(text), text)
 
-    @unittest.expectedFailure
-    def test_bug_a_thousands_comma_is_read_as_a_decimal_point(self):
-        # BUG: '1,250k' becomes '1.25K' (one thousand times too small).
-        self.assertTrue(own.price('1,250k').endswith('M'), own.price('1,250k'))
+    def test_a_thousands_comma_is_not_a_decimal_point(self):
+        self.assertEqual(own.price('1,250k'), '1.25M')
+        self.assertEqual(own.price('1,5m'), '1.5M')
 
-    @unittest.expectedFailure
-    def test_bug_one_decimal_drops_the_second_digit(self):
-        # BUG: '%.1f' turns 1.25M into '1.2M' and 2.05M into '2M', so the card shows another price.
+    def test_two_decimals_are_kept(self):
         self.assertEqual(own.price('$1.25m'), '1.25M')
+        self.assertEqual(own.price('~2.05m'), '~2.05M')
 
 
 class WeaponOf(unittest.TestCase):
@@ -45,12 +43,9 @@ class WeaponOf(unittest.TestCase):
     def test_a_label_with_no_gun_is_none(self):
         self.assertIsNone(own.weapon_of(GUNS, '', 'budget build'))
 
-    @unittest.expectedFailure
-    def test_bug_an_alias_inside_an_ordinary_word_guesses_a_gun(self):
-        # BUG: aliases match as substrings, so 'Survival' -> AS Val, 'rainbow' -> Compound Bow,
-        # 'scarecrow' -> SCAR-H. A bare code with such a label is filed under the wrong gun
-        # instead of being dropped.
-        for label in ('Survival', 'best value', 'rainbow', 'scarecrow'):
+    def test_a_name_or_alias_inside_an_ordinary_word_is_no_gun(self):
+        # Was a bug: substring matching filed 'Survival' under AS Val and 'August' under AUG.
+        for label in ('Survival', 'best value', 'rainbow', 'scarecrow', 'August'):
             self.assertIsNone(own.weapon_of(GUNS, '', label), label)
 
 

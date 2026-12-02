@@ -69,10 +69,8 @@ class Pages(unittest.TestCase):
         self.assertNotIn('<b>X', page)
         self.assertIn('&lt;b&gt;X&amp;Y', page)
 
-    @unittest.expectedFailure
-    def test_bug_a_backslash_in_a_name_breaks_the_title(self):
-        # BUG: page() passes the title to re.sub as a replacement string, so '\' is read as an
-        # escape ('Dr\Gun' raises "bad escape \G"). The description uses a lambda and is safe.
+    def test_a_backslash_in_a_name_survives_the_title(self):
+        # Was a bug: the title went to re.sub as a replacement string, so 'Dr\Gun' raised "bad escape \G".
         creators = pages.assign({'x': dict(name='Dr\\Gun')})
         pages.write(creators, [])
         self.assertIn('<title>Dr\\Gun', open(os.path.join(self.docs, 'drgun', 'index.html')).read())

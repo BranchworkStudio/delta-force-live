@@ -73,13 +73,12 @@ def weapon_of(guns, prefix, label):
         k = NTAIL.sub('', norm(c))
         if k in gkey: return gkey[k]
         if k in ALIAS: return ALIAS[k]
-    k = norm(label)
-    hit = [g for g in guns if norm(g) and norm(g) in k]
-    if hit: return max(hit, key=lambda g: len(norm(g)))
-    # An alias must be whole words of the label ("Lever Action", "qbz95"), never part of one:
-    # "Survival" is not a Val, "rainbow" not a bow.
+    # A gun name or alias must be whole words of the label ("Lever Action", "qbz95", "M4A1"), never
+    # part of one: "August" is not an AUG, "Survival" not a Val, "rainbow" not a bow.
     w = re.findall(r'[a-z]+|[0-9]+', (label or '').lower())
     spans = {''.join(w[i:j]) for i in range(len(w)) for j in range(i + 1, len(w) + 1)}
+    hit = [g for g in guns if norm(g) and norm(g) in spans]
+    if hit: return max(hit, key=lambda g: len(norm(g)))
     hit = [a for a in ALIAS if a in spans]
     return ALIAS[max(hit, key=len)] if hit else None
 
@@ -191,8 +190,11 @@ def price(text):
     """'~1500k' -> '~1.5M', '$250k' -> '250K'. None when there is no price in it."""
     m = MONEY.search(text or '')
     if not m: return None
-    k = float(m.group(2).replace(',', '.')) * (1000 if m.group(3).lower().startswith('m') else 1)
-    return (m.group(1) or '') + (('%.1f' % (k / 1000)).rstrip('0').rstrip('.') + 'M' if k >= 1000
+    n = m.group(2)
+    # "1,250k" is a thousands comma, "1,5m" a decimal one: three digits after it decide.
+    n = n.replace(',', '') if re.fullmatch(r'\d+,\d{3}', n) else n.replace(',', '.')
+    k = float(n) * (1000 if m.group(3).lower().startswith('m') else 1)
+    return (m.group(1) or '') + (('%.2f' % (k / 1000)).rstrip('0').rstrip('.') + 'M' if k >= 1000
                                  else '%g' % k + 'K')
 
 

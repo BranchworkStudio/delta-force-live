@@ -76,8 +76,8 @@ def page(tpl, cid, c, n, m):
                        'each linked to %s\'s own page.' % (c['name'], n, 'build' if n == 1 else 'builds',
                                                           m, 'weapon' if m == 1 else 'weapons', c['name']))
     t = tpl.replace('<!doctype html>\n', '<!doctype html>\n' + MARK + '\n', 1)
-    t = re.sub(r'<title>[^<]*</title>', '<title>%s</title>' % title, t, count=1)
-    t = re.sub(r'(<meta property="og:title" content=")[^"]*', r'\g<1>' + title, t, count=1)
+    t = re.sub(r'<title>[^<]*</title>', lambda _: '<title>%s</title>' % title, t, count=1)
+    t = re.sub(r'(<meta property="og:title" content=")[^"]*', lambda x: x.group(1) + title, t, count=1)
     t = re.sub(r'(<meta name="description" content=")[^"]*', lambda x: x.group(1) + desc, t, count=1)
     t = re.sub(r'(<meta property="og:description" content=")[^"]*', lambda x: x.group(1) + desc, t, count=1)
     # The person, not "Loadouts", heads the page — and is there before any script has run, so the
