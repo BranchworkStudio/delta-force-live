@@ -2,19 +2,22 @@
 #
 # The rest of the board is live: the poller writes to Supabase and the page reads it every 30
 # seconds. The Loadouts tab is the one part that is a file in this repo, so this is what keeps it
-# honest — a build a creator changed yesterday is on the page by breakfast, without anyone
+# honest — a build a creator changed yesterday is on the page the next day, without anyone
 # remembering to run anything.
 #
-# It commits only when the builds actually changed. build.py keeps the previous `updated` date
-# when it reads the same pages and finds the same thing, so a quiet morning produces no commit
-# and the tab does not claim to have been updated when it was not. It also refuses to write a
+# build.py keeps the previous `updated` date when it reads the same pages and finds the same
+# thing, so the tab does not claim to have been updated when it was not. A quiet morning still
+# makes one small commit: loadouts-meta.json gets a new `built`, on purpose, because the admin
+# page's "missed a run" warning reads it. It also refuses to write a
 # file that lost a third of its builds — an unattended job that can quietly empty the page is
 # worse than one that fails.
 name: Loadouts
 
 on:
   schedule:
-    - cron: "0 5 * * *"     # 07:00 in Copenhagen through the summer, 06:00 through the winter
+    # Off the hour on purpose: GitHub delays scheduled jobs, worst at :00 (runs on "0 5" started at
+    # 14:00-16:45 UTC). Still not a promise; GitHub may start it late anyway.
+    - cron: "23 4 * * *"
   workflow_dispatch:         # and by hand, from the Actions tab
 
 concurrency:
@@ -30,6 +33,11 @@ jobs:
     if: github.repository == 'BranchworkStudio/delta-force-live'
     steps:
       - uses: actions/checkout@v4
+
+      # The parsers and the refusals guard an unattended job that commits to the live site.
+      - name: Test the parsers and the build
+        working-directory: tools/loadouts
+        run: python3 -m unittest test_own test_parsers test_build
 
       - name: Read the creators' pages
         working-directory: tools/loadouts
