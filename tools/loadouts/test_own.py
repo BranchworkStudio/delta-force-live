@@ -34,3 +34,15 @@ class Collect(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class WeaponOfLabel(unittest.TestCase):
+    def test_an_alias_inside_an_ordinary_word_is_not_a_gun(self):
+        # A bare code under such a label must be dropped, not filed under AS Val / Compound Bow / SCAR-H.
+        for label in ('Survival', 'best value', 'rainbow', 'scarecrow'):
+            self.assertIsNone(own.weapon_of(GUNS, '', label), label)
+
+    def test_an_alias_as_its_own_word_still_names_the_gun(self):
+        for label, gun in [('Val budget', 'AS Val'), ('tommy-gun', 'Thompson SMG'), ('SCAR17 meta', 'SCAR-H'),
+                           ('qbz95 cheap', 'QBZ95-1'), ('Lever Action', 'Lever-action Rifle'), ('bow', 'Compound Bow')]:
+            self.assertEqual(own.weapon_of(GUNS, '', label), gun, label)
