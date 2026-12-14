@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-14",
  "sources": {
   "leissik": {
    "name": "Leissik's build doc",
@@ -2382,7 +2382,7 @@
    "tags": [
     "Season 12"
    ],
-   "pos": 1
+   "pos": 2
   },
   {
    "weapon": "Compound Bow",
@@ -7338,7 +7338,7 @@
    "tags": [
     "Season 12"
    ],
-   "pos": 0
+   "pos": 1
   },
   {
    "weapon": "QCQ171",
@@ -8933,7 +8933,7 @@
    "tags": [
     "Season 12"
    ],
-   "pos": 2
+   "pos": 0
   },
   {
    "weapon": "SR9",
