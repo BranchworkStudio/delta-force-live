@@ -1,14 +1,14 @@
 {
- "built": "2026-12-19T10:37:05+00:00",
- "status": "unchanged",
+ "built": "2026-12-20T10:42:27+00:00",
+ "status": "written",
  "note": null,
- "builds": 742,
+ "builds": 743,
  "creators": 9,
  "weapons": 67,
  "guns": 69,
  "avatars": 9,
  "by_creator": {
-  "leissik": 144,
+  "leissik": 145,
   "roguemonkey": 139,
   "medow": 113,
   "poach": 82,
@@ -19,7 +19,7 @@
   "deathlapse": 38
  },
  "by_mode": {
-  "operations": 603,
+  "operations": 604,
   "warfare": 139
  },
  "dated": 82,
