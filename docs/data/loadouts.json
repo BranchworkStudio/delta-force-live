@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "sources": {
   "leissik": {
    "name": "Leissik's build doc",
@@ -2275,20 +2275,6 @@
    "mode": "operations",
    "creator": "poach",
    "source": "poach",
-   "code": "6KIBSS806F3769TRGAG41",
-   "url": "https://www.deltaforce.build/poach",
-   "added": "2026-07-04",
-   "note": "",
-   "tags": [
-    "600K"
-   ],
-   "pos": 10
-  },
-  {
-   "weapon": "CI-19",
-   "mode": "operations",
-   "creator": "poach",
-   "source": "poach",
    "code": "6KP7SH806F3769TRGAG41",
    "url": "https://www.deltaforce.build/poach",
    "added": "2026-07-25",
@@ -2297,6 +2283,20 @@
     "290K"
    ],
    "pos": 73
+  },
+  {
+   "weapon": "CI-19",
+   "mode": "operations",
+   "creator": "poach",
+   "source": "poach",
+   "code": "6MAOQMK06F3769TRGAG41",
+   "url": "https://www.deltaforce.build/poach",
+   "added": "2026-12-22",
+   "note": "",
+   "tags": [
+    "600K"
+   ],
+   "pos": 10
   },
   {
    "weapon": "CI-19",
@@ -4933,9 +4933,9 @@
    "mode": "operations",
    "creator": "poach",
    "source": "poach",
-   "code": "6LS7O7C06F3769TRGAG41",
+   "code": "6MAOQR006F3769TRGAG41",
    "url": "https://www.deltaforce.build/poach",
-   "added": "2026-11-08",
+   "added": "2026-12-22",
    "note": "",
    "tags": [
     "1M"
