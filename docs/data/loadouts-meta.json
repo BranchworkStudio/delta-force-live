@@ -1,6 +1,6 @@
 {
- "built": "2026-12-25T12:01:29+00:00",
- "status": "unchanged",
+ "built": "2026-12-26T11:33:26+00:00",
+ "status": "written",
  "note": null,
  "builds": 743,
  "creators": 9,
@@ -23,7 +23,7 @@
   "warfare": 139
  },
  "dated": 82,
- "noted": 455,
+ "noted": 411,
  "skipped": {
   "kept from the last run: medow": 113,
   "leissik duplicate code": 3,

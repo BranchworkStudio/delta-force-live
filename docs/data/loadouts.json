@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-26",
  "sources": {
   "leissik": {
    "name": "Leissik's build doc",
@@ -425,9 +425,11 @@
    "added": null,
    "note": "",
    "tags": [
-    "430K"
+    "Standard",
+    "430K",
+    "Rifle"
    ],
-   "pos": 64
+   "pos": 31
   },
   {
    "weapon": "AK-12",
@@ -437,11 +439,13 @@
    "code": "AK-12 Assault Rifle-Operations (Extraction Mode)-6LKABSG04JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "Budget",
+   "note": "",
    "tags": [
-    "230K"
+    "Budget",
+    "230K",
+    "Rifle"
    ],
-   "pos": 65
+   "pos": 32
   },
   {
    "weapon": "AK-12",
@@ -669,11 +673,13 @@
    "code": "AKM Assault Rifle-Operations-6L0TLIO04JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "2-4",
+   "note": "",
    "tags": [
-    "470K"
+    "2-4",
+    "470K",
+    "Rifle"
    ],
-   "pos": 62
+   "pos": 29
   },
   {
    "weapon": "AKM",
@@ -683,11 +689,13 @@
    "code": "AKM Assault Rifle-Operations-6L1FJKO04JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "Speed",
+   "note": "",
    "tags": [
-    "530K"
+    "Speed",
+    "530K",
+    "Rifle"
    ],
-   "pos": 61
+   "pos": 28
   },
   {
    "weapon": "AKM",
@@ -953,11 +961,13 @@
    "code": "AN-94 Assault Rifle-Operations (Extraction Mode)-6LTR6EG04JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "3X",
+   "note": "",
    "tags": [
-    "600K"
+    "3X",
+    "600K",
+    "Rifle"
    ],
-   "pos": 76
+   "pos": 43
   },
   {
    "weapon": "AN-94",
@@ -1073,11 +1083,13 @@
    "code": "AR-57 Assault Rifle-Operations (Extraction Mode)-6LKAACG04JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "Hipfire",
+   "note": "",
    "tags": [
-    "580K"
+    "Hipfire",
+    "580K",
+    "Rifle"
    ],
-   "pos": 8
+   "pos": 2
   },
   {
    "weapon": "AR-57",
@@ -1089,9 +1101,11 @@
    "added": null,
    "note": "",
    "tags": [
-    "700K"
+    "Standard",
+    "700K",
+    "Rifle"
    ],
-   "pos": 12
+   "pos": 3
   },
   {
    "weapon": "AR-57",
@@ -1101,11 +1115,13 @@
    "code": "AR-57 Assault Rifle-Operations (Extraction Mode)-6LKAAFO04JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "Budget",
+   "note": "",
    "tags": [
-    "522K"
+    "Budget",
+    "522K",
+    "Rifle"
    ],
-   "pos": 16
+   "pos": 4
   },
   {
    "weapon": "AR-57",
@@ -1327,11 +1343,13 @@
    "code": "AS Val Assault Rifle-Operations (Extraction Mode)-6LD4MK804JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "Burst",
+   "note": "",
    "tags": [
-    "530K"
+    "Burst",
+    "530K",
+    "Rifle"
    ],
-   "pos": 52
+   "pos": 19
   },
   {
    "weapon": "AS Val",
@@ -1343,9 +1361,11 @@
    "added": null,
    "note": "",
    "tags": [
-    "800K"
+    "Standard",
+    "800K",
+    "Rifle"
    ],
-   "pos": 48
+   "pos": 17
   },
   {
    "weapon": "AS Val",
@@ -1355,11 +1375,13 @@
    "code": "AS Val Assault Rifle-Operations (Extraction Mode)-6LKAB0C04JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "Hipfire",
+   "note": "",
    "tags": [
-    "550K"
+    "Hipfire",
+    "550K",
+    "Rifle"
    ],
-   "pos": 50
+   "pos": 18
   },
   {
    "weapon": "AS Val",
@@ -1369,11 +1391,13 @@
    "code": "AS Val Assault Rifle-Operations (Extraction Mode)-6LKAB4804JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "Budget",
+   "note": "",
    "tags": [
-    "360K"
+    "Budget",
+    "360K",
+    "Rifle"
    ],
-   "pos": 53
+   "pos": 20
   },
   {
    "weapon": "AS Val",
@@ -1766,9 +1790,11 @@
    "added": null,
    "note": "",
    "tags": [
-    "530K"
+    "Standard",
+    "530K",
+    "Rifle"
    ],
-   "pos": 57
+   "pos": 24
   },
   {
    "weapon": "AUG",
@@ -1778,11 +1804,13 @@
    "code": "AUG Assault Rifle-Operations (Extraction Mode)-6LKAB9O04JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "Budget",
+   "note": "",
    "tags": [
-    "260K"
+    "Budget",
+    "260K",
+    "Rifle"
    ],
-   "pos": 58
+   "pos": 25
   },
   {
    "weapon": "AUG",
@@ -1936,9 +1964,11 @@
    "added": null,
    "note": "",
    "tags": [
-    "1M"
+    "Standard",
+    "1M",
+    "Sniper Rifle"
    ],
-   "pos": 7
+   "pos": 71
   },
   {
    "weapon": "AWM",
@@ -2252,9 +2282,11 @@
    "added": null,
    "note": "",
    "tags": [
-    "560K"
+    "Standard",
+    "560K",
+    "Rifle"
    ],
-   "pos": 44
+   "pos": 15
   },
   {
    "weapon": "CI-19",
@@ -2264,11 +2296,13 @@
    "code": "CI-19 Assault Rifle-Operations (Extraction Mode)-6LKAAU804JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "Budget",
+   "note": "",
    "tags": [
-    "300K"
+    "Budget",
+    "300K",
+    "Rifle"
    ],
-   "pos": 46
+   "pos": 16
   },
   {
    "weapon": "CI-19",
@@ -2941,9 +2975,11 @@
    "added": null,
    "note": "",
    "tags": [
-    "700K"
+    "Standard",
+    "700K",
+    "Rifle"
    ],
-   "pos": 59
+   "pos": 26
   },
   {
    "weapon": "K416",
@@ -2953,11 +2989,13 @@
    "code": "K416 Assault Rifle-Operations (Extraction Mode)-6LKABEG04JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "Budget",
+   "note": "",
    "tags": [
-    "400K"
+    "Budget",
+    "400K",
+    "Rifle"
    ],
-   "pos": 60
+   "pos": 27
   },
   {
    "weapon": "K416",
@@ -3219,9 +3257,11 @@
    "added": null,
    "note": "",
    "tags": [
-    "950K"
+    "Standard",
+    "950K",
+    "Rifle"
    ],
-   "pos": 40
+   "pos": 13
   },
   {
    "weapon": "K437",
@@ -3231,11 +3271,13 @@
    "code": "K437 Assault Rifle-Operations (Extraction Mode)-6LKAAQK04JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "Budget",
+   "note": "",
    "tags": [
-    "370K"
+    "Budget",
+    "370K",
+    "Rifle"
    ],
-   "pos": 42
+   "pos": 14
   },
   {
    "weapon": "K437",
@@ -3496,9 +3538,11 @@
    "added": null,
    "note": "",
    "tags": [
-    "620K"
+    "Standard",
+    "620K",
+    "Rifle"
    ],
-   "pos": 36
+   "pos": 11
   },
   {
    "weapon": "KC-17",
@@ -3508,11 +3552,13 @@
    "code": "KC-17 Assault Rifle-Operations (Extraction Mode)-6LKAAOC04JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "Budget",
+   "note": "",
    "tags": [
-    "350K"
+    "Budget",
+    "350K",
+    "Rifle"
    ],
-   "pos": 38
+   "pos": 12
   },
   {
    "weapon": "KC-17",
@@ -3932,11 +3978,13 @@
    "code": "M14 Marksman Rifle-Operations (Extraction Mode)-6L8H5H804JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "No Recoil",
+   "note": "",
    "tags": [
-    "850K"
+    "No Recoil",
+    "850K",
+    "Rifle"
    ],
-   "pos": 67
+   "pos": 34
   },
   {
    "weapon": "M14",
@@ -3946,11 +3994,13 @@
    "code": "M14 Marksman Rifle-Operations (Extraction Mode)-6LKAC8004JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "Drug Mag",
+   "note": "",
    "tags": [
-    "1M"
+    "Drug Mag",
+    "1M",
+    "Rifle"
    ],
-   "pos": 66
+   "pos": 33
   },
   {
    "weapon": "M14",
@@ -4162,9 +4212,11 @@
    "added": null,
    "note": "",
    "tags": [
-    "450K"
+    "Standard",
+    "450K",
+    "LMG"
    ],
-   "pos": 18
+   "pos": 67
   },
   {
    "weapon": "M249",
@@ -4358,9 +4410,11 @@
    "added": null,
    "note": "",
    "tags": [
-    "850K"
+    "Standard",
+    "850K",
+    "LMG"
    ],
-   "pos": 10
+   "pos": 65
   },
   {
    "weapon": "M250",
@@ -4370,11 +4424,13 @@
    "code": "M250 General Machine Gun-Operations (Extraction Mode)-6LSRVVO04JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "Havok",
+   "note": "",
    "tags": [
-    "800K"
+    "Havok",
+    "800K",
+    "LMG"
    ],
-   "pos": 14
+   "pos": 66
   },
   {
    "weapon": "M250",
@@ -4582,9 +4638,11 @@
    "added": null,
    "note": "",
    "tags": [
-    "420K"
+    "Standard",
+    "420K",
+    "Rifle"
    ],
-   "pos": 63
+   "pos": 30
   },
   {
    "weapon": "M4A1",
@@ -4924,9 +4982,11 @@
    "added": null,
    "note": "",
    "tags": [
-    "830K"
+    "Standard",
+    "830K",
+    "Rifle"
    ],
-   "pos": 56
+   "pos": 23
   },
   {
    "weapon": "M7",
@@ -5202,9 +5262,11 @@
    "added": null,
    "note": "",
    "tags": [
-    "470K"
+    "Standard",
+    "470K",
+    "Sniper Rifle"
    ],
-   "pos": 11
+   "pos": 72
   },
   {
    "weapon": "M700",
@@ -5214,11 +5276,13 @@
    "code": "M700 Sniper Rifle-Operations (Extraction Mode)-6LKD2CK04JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "Havok (No Recoil)",
+   "note": "Havok",
    "tags": [
-    "900K"
+    "No Recoil",
+    "900K",
+    "Sniper Rifle"
    ],
-   "pos": 27
+   "pos": 76
   },
   {
    "weapon": "M700",
@@ -5228,11 +5292,13 @@
    "code": "M700 Sniper Rifle-Operations (Extraction Mode)-6LKLL0C04JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "Havok (Rapid)",
+   "note": "Havok",
    "tags": [
-    "800K"
+    "Rapid",
+    "800K",
+    "Sniper Rifle"
    ],
-   "pos": 23
+   "pos": 75
   },
   {
    "weapon": "M700",
@@ -5312,9 +5378,11 @@
    "added": null,
    "note": "",
    "tags": [
-    "1.2M"
+    "Standard",
+    "1.2M",
+    "Sniper Rifle"
    ],
-   "pos": 3
+   "pos": 70
   },
   {
    "weapon": "M82",
@@ -5442,11 +5510,13 @@
    "code": "MCX LT Assault Rifle-Operations (Extraction Mode)-6LKAAGO04JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "Budget",
+   "note": "",
    "tags": [
-    "290K"
+    "Budget",
+    "290K",
+    "Rifle"
    ],
-   "pos": 20
+   "pos": 5
   },
   {
    "weapon": "MCX LT",
@@ -5458,9 +5528,11 @@
    "added": null,
    "note": "",
    "tags": [
-    "474K"
+    "Standard",
+    "474K",
+    "Rifle"
    ],
-   "pos": 24
+   "pos": 6
   },
   {
    "weapon": "MCX LT",
@@ -5470,11 +5542,13 @@
    "code": "MCX LT Assault Rifle-Operations (Extraction Mode)-6LKAAJ004JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "Hipfire",
+   "note": "",
    "tags": [
-    "420K"
+    "Hipfire",
+    "420K",
+    "Rifle"
    ],
-   "pos": 28
+   "pos": 7
   },
   {
    "weapon": "MCX LT",
@@ -5600,11 +5674,13 @@
    "code": "MDR Assault Rifle-Operations (Extraction Mode)-6LA6S4O04JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "3X",
+   "note": "",
    "tags": [
-    "900K"
+    "3X",
+    "900K",
+    "Rifle"
    ],
-   "pos": 73
+   "pos": 40
   },
   {
    "weapon": "MDR",
@@ -5614,11 +5690,13 @@
    "code": "MDR Assault Rifle-Operations (Extraction Mode)-6LKACO004JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "CQB",
+   "note": "",
    "tags": [
-    "930K"
+    "CQB",
+    "930K",
+    "Rifle"
    ],
-   "pos": 74
+   "pos": 41
   },
   {
    "weapon": "MDR",
@@ -5628,11 +5706,13 @@
    "code": "MDR Assault Rifle-Operations (Extraction Mode)-6LKACP404JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "Hipfire",
+   "note": "",
    "tags": [
-    "900K"
+    "Hipfire",
+    "900K",
+    "Rifle"
    ],
-   "pos": 75
+   "pos": 42
   },
   {
    "weapon": "MDR",
@@ -5868,11 +5948,13 @@
    "code": "MK4 Submachine Gun-Operations (Extraction Mode)-6L9CHCS04JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "3X",
+   "note": "",
    "tags": [
-    "600K"
+    "3X",
+    "600K",
+    "SMG"
    ],
-   "pos": 13
+   "pos": 47
   },
   {
    "weapon": "MK4",
@@ -5882,11 +5964,13 @@
    "code": "MK4 Submachine Gun-Operations (Extraction Mode)-6LCCHD004JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "Full Auto",
+   "note": "",
    "tags": [
-    "650K"
+    "Full Auto",
+    "650K",
+    "SMG"
    ],
-   "pos": 5
+   "pos": 45
   },
   {
    "weapon": "MK4",
@@ -5896,11 +5980,13 @@
    "code": "MK4 Submachine Gun-Operations (Extraction Mode)-6LJJMLG04JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "ADS",
+   "note": "",
    "tags": [
-    "600K"
+    "ADS",
+    "600K",
+    "SMG"
    ],
-   "pos": 17
+   "pos": 48
   },
   {
    "weapon": "MK4",
@@ -5910,11 +5996,13 @@
    "code": "MK4 Submachine Gun-Operations (Extraction Mode)-6LKACS804JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "Hipfire",
+   "note": "",
    "tags": [
-    "530K"
+    "Hipfire",
+    "530K",
+    "SMG"
    ],
-   "pos": 1
+   "pos": 44
   },
   {
    "weapon": "MK4",
@@ -5924,11 +6012,13 @@
    "code": "MK4 Submachine Gun-Operations (Extraction Mode)-6LO9P2804JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "Budget",
+   "note": "",
    "tags": [
-    "320K"
+    "Budget",
+    "320K",
+    "SMG"
    ],
-   "pos": 9
+   "pos": 46
   },
   {
    "weapon": "MK4",
@@ -6134,25 +6224,13 @@
    "code": "MK47 Assault Rifle-Operations (Extraction Mode)-6LMCDCS04JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "Short Barrel",
+   "note": "",
    "tags": [
-    "600K"
+    "Short Barrel",
+    "600K",
+    "Rifle"
    ],
-   "pos": 32
-  },
-  {
-   "weapon": "MK47",
-   "mode": "operations",
-   "creator": "muomuo",
-   "source": "muomuo",
-   "code": "MK47 Assault Rifle-Operations (Extraction Mode)-6LMCDDG04JR8MA4B021SH",
-   "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
-   "added": null,
-   "note": "Long Barrel",
-   "tags": [
-    "740K"
-   ],
-   "pos": 30
+   "pos": 9
   },
   {
    "weapon": "MK47",
@@ -6162,11 +6240,29 @@
    "code": "MK47 Assault Rifle-Operations (Extraction Mode)-6LMKQFO04JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "No Recoil",
+   "note": "",
    "tags": [
-    "730K"
+    "No Recoil",
+    "730K",
+    "Rifle"
    ],
-   "pos": 34
+   "pos": 10
+  },
+  {
+   "weapon": "MK47",
+   "mode": "operations",
+   "creator": "muomuo",
+   "source": "muomuo",
+   "code": "MK47 Assault Rifle-Operations (Extraction Mode)-6MBOR4K04JR8MA4B021SH",
+   "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
+   "added": null,
+   "note": "",
+   "tags": [
+    "Long Barrel",
+    "740K",
+    "Rifle"
+   ],
+   "pos": 8
   },
   {
    "weapon": "MK47",
@@ -6492,11 +6588,13 @@
    "code": "MP7 Submachine Gun-Operations (Extraction Mode)-6LD4NOG04JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "Budget",
+   "note": "",
    "tags": [
-    "400K"
+    "Budget",
+    "400K",
+    "SMG"
    ],
-   "pos": 33
+   "pos": 53
   },
   {
    "weapon": "MP7",
@@ -6506,11 +6604,13 @@
    "code": "MP7 Submachine Gun-Operations (Extraction Mode)-6LKAD9C04JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "Hipfire",
+   "note": "",
    "tags": [
-    "660K"
+    "Hipfire",
+    "660K",
+    "SMG"
    ],
-   "pos": 29
+   "pos": 51
   },
   {
    "weapon": "MP7",
@@ -6522,9 +6622,11 @@
    "added": null,
    "note": "",
    "tags": [
-    "660K"
+    "Standard",
+    "660K",
+    "SMG"
    ],
-   "pos": 31
+   "pos": 52
   },
   {
    "weapon": "MP7",
@@ -6768,9 +6870,11 @@
    "added": null,
    "note": "",
    "tags": [
-    "420K"
+    "Standard",
+    "420K",
+    "SMG"
    ],
-   "pos": 39
+   "pos": 56
   },
   {
    "weapon": "P90",
@@ -6780,11 +6884,13 @@
    "code": "P90 Submachine Gun-Operations (Extraction Mode)-6LKADIK04JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "Hipfire",
+   "note": "",
    "tags": [
-    "300K"
+    "Hipfire",
+    "300K",
+    "SMG"
    ],
-   "pos": 41
+   "pos": 57
   },
   {
    "weapon": "P90",
@@ -6982,9 +7088,11 @@
    "added": null,
    "note": "",
    "tags": [
-    "560K"
+    "Standard",
+    "560K",
+    "LMG"
    ],
-   "pos": 22
+   "pos": 68
   },
   {
    "weapon": "PKM",
@@ -6994,11 +7102,13 @@
    "code": "PKM General Machine Gun-Operations (Extraction Mode)-6LSRM8C04JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "Havok",
+   "note": "",
    "tags": [
-    "670K"
+    "Havok",
+    "670K",
+    "LMG"
    ],
-   "pos": 26
+   "pos": 69
   },
   {
    "weapon": "PKM",
@@ -7390,9 +7500,11 @@
    "added": null,
    "note": "",
    "tags": [
-    "410K"
+    "Standard",
+    "410K",
+    "SMG"
    ],
-   "pos": 21
+   "pos": 49
   },
   {
    "weapon": "QCQ171",
@@ -7402,11 +7514,13 @@
    "code": "QCQ171 Submachine Gun-Operations (Extraction Mode)-6LNLALC04JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "Budget",
+   "note": "",
    "tags": [
-    "240K"
+    "Budget",
+    "240K",
+    "SMG"
    ],
-   "pos": 25
+   "pos": 50
   },
   {
    "weapon": "QCQ171",
@@ -7563,9 +7677,11 @@
    "added": null,
    "note": "",
    "tags": [
-    "360K"
+    "Standard",
+    "360K",
+    "LMG"
    ],
-   "pos": 2
+   "pos": 63
   },
   {
    "weapon": "QJB201",
@@ -7575,11 +7691,13 @@
    "code": "QJB201 Light Machine Gun-Operations (Extraction Mode)-6LKADPS04JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "Hipfire",
+   "note": "",
    "tags": [
-    "450K"
+    "Hipfire",
+    "450K",
+    "LMG"
    ],
-   "pos": 6
+   "pos": 64
   },
   {
    "weapon": "QJB201",
@@ -7773,9 +7891,11 @@
    "added": null,
    "note": "",
    "tags": [
-    "320K"
+    "Standard",
+    "320K",
+    "Sniper Rifle"
    ],
-   "pos": 15
+   "pos": 73
   },
   {
    "weapon": "R93",
@@ -7941,11 +8061,13 @@
    "code": "RM277-Operations (Extraction Mode)-6LFPLB804JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "Budget",
+   "note": "",
    "tags": [
-    "300K"
+    "Budget",
+    "300K",
+    "Rifle"
    ],
-   "pos": 4
+   "pos": 1
   },
   {
    "weapon": "RM277",
@@ -7957,7 +8079,9 @@
    "added": null,
    "note": "",
    "tags": [
-    "450K"
+    "Standard",
+    "450K",
+    "Rifle"
    ],
    "pos": 0
   },
@@ -8165,11 +8289,13 @@
    "code": "SCAR-H Battle Rifle-Operations (Extraction Mode)-6LA70QG04JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "2X",
+   "note": "",
    "tags": [
-    "560K"
+    "2X",
+    "560K",
+    "Rifle"
    ],
-   "pos": 55
+   "pos": 22
   },
   {
    "weapon": "SCAR-H",
@@ -8181,9 +8307,11 @@
    "added": null,
    "note": "",
    "tags": [
-    "500K"
+    "Standard",
+    "500K",
+    "Rifle"
    ],
-   "pos": 54
+   "pos": 21
   },
   {
    "weapon": "SCAR-H",
@@ -8371,9 +8499,11 @@
    "added": null,
    "note": "",
    "tags": [
-    "460K"
+    "Standard",
+    "460K",
+    "Rifle"
    ],
-   "pos": 71
+   "pos": 38
   },
   {
    "weapon": "SKS",
@@ -8501,9 +8631,11 @@
    "added": null,
    "note": "",
    "tags": [
-    "410K"
+    "Standard",
+    "410K",
+    "SMG"
    ],
-   "pos": 47
+   "pos": 60
   },
   {
    "weapon": "SMG-45",
@@ -8655,9 +8787,11 @@
    "added": null,
    "note": "",
    "tags": [
-    "700K"
+    "Standard",
+    "700K",
+    "Rifle"
    ],
-   "pos": 69
+   "pos": 36
   },
   {
    "weapon": "SR-25",
@@ -8667,11 +8801,13 @@
    "code": "SR-25 Marksman Rifle-Operations (Extraction Mode)-6LKACL004JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "CQB",
+   "note": "",
    "tags": [
-    "820K"
+    "CQB",
+    "820K",
+    "Rifle"
    ],
-   "pos": 70
+   "pos": 37
   },
   {
    "weapon": "SR-25",
@@ -8837,11 +8973,13 @@
    "code": "SR-3M Compact Assault Rifle-Operations (Extraction Mode)-6LKADBS04JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "ADS/Hipfire",
+   "note": "",
    "tags": [
-    "400K"
+    "ADS/Hipfire",
+    "400K",
+    "SMG"
    ],
-   "pos": 35
+   "pos": 54
   },
   {
    "weapon": "SR-3M",
@@ -8851,11 +8989,13 @@
    "code": "SR-3M Compact Assault Rifle-Operations (Extraction Mode)-6LKADEG04JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "Hipfire",
+   "note": "",
    "tags": [
-    "560K"
+    "Hipfire",
+    "560K",
+    "SMG"
    ],
-   "pos": 37
+   "pos": 55
   },
   {
    "weapon": "SR-3M",
@@ -9038,9 +9178,11 @@
    "added": null,
    "note": "",
    "tags": [
-    "300K"
+    "Standard",
+    "300K",
+    "Sniper Rifle"
    ],
-   "pos": 19
+   "pos": 74
   },
   {
    "weapon": "SV-98",
@@ -9132,9 +9274,11 @@
    "added": null,
    "note": "",
    "tags": [
-    "644K"
+    "Standard",
+    "644K",
+    "Rifle"
    ],
-   "pos": 68
+   "pos": 35
   },
   {
    "weapon": "SVCH",
@@ -9288,9 +9432,11 @@
    "added": null,
    "note": "",
    "tags": [
-    "450K"
+    "Standard",
+    "450K",
+    "Rifle"
    ],
-   "pos": 72
+   "pos": 39
   },
   {
    "weapon": "SVD",
@@ -9418,11 +9564,13 @@
    "code": "Thompson SMG-Operations (Extraction Mode)-6LO9PN804JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "ADS",
+   "note": "",
    "tags": [
-    "560K"
+    "ADS",
+    "560K",
+    "SMG"
    ],
-   "pos": 51
+   "pos": 62
   },
   {
    "weapon": "Thompson SMG",
@@ -9432,11 +9580,13 @@
    "code": "Thompson SMG-Operations (Extraction Mode)-6LO9PTK04JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "Hipfire",
+   "note": "",
    "tags": [
-    "550K"
+    "Hipfire",
+    "550K",
+    "SMG"
    ],
-   "pos": 49
+   "pos": 61
   },
   {
    "weapon": "Thompson SMG",
@@ -9774,11 +9924,13 @@
    "code": "Vector Submachine Gun-Operations (Extraction Mode)-6LKADLC04JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
-   "note": "Hipfire",
+   "note": "",
    "tags": [
-    "580K"
+    "Hipfire",
+    "580K",
+    "SMG"
    ],
-   "pos": 45
+   "pos": 59
   },
   {
    "weapon": "Vector",
@@ -9790,9 +9942,11 @@
    "added": null,
    "note": "",
    "tags": [
-    "670K"
+    "Standard",
+    "670K",
+    "SMG"
    ],
-   "pos": 43
+   "pos": 58
   },
   {
    "weapon": "Vector",
