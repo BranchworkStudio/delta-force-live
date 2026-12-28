@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-28",
  "sources": {
   "leissik": {
    "name": "Leissik's build doc",
@@ -9561,22 +9561,6 @@
    "mode": "operations",
    "creator": "muomuo",
    "source": "muomuo",
-   "code": "Thompson SMG-Operations (Extraction Mode)-6LO9PN804JR8MA4B021SH",
-   "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
-   "added": null,
-   "note": "",
-   "tags": [
-    "ADS",
-    "560K",
-    "SMG"
-   ],
-   "pos": 62
-  },
-  {
-   "weapon": "Thompson SMG",
-   "mode": "operations",
-   "creator": "muomuo",
-   "source": "muomuo",
    "code": "Thompson SMG-Operations (Extraction Mode)-6LO9PTK04JR8MA4B021SH",
    "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
    "added": null,
@@ -9587,6 +9571,22 @@
     "SMG"
    ],
    "pos": 61
+  },
+  {
+   "weapon": "Thompson SMG",
+   "mode": "operations",
+   "creator": "muomuo",
+   "source": "muomuo",
+   "code": "Thompson Submachine Gun-Operations (Extraction Mode)-6MCG2TC04JR8MA4B021SH",
+   "url": "https://docs.google.com/spreadsheets/d/1zBJQ8lMxf4syHUnLGhdbiJSn1CX9tQJ0KGwhLOqPOhM/edit?gid=0",
+   "added": null,
+   "note": "",
+   "tags": [
+    "ADS",
+    "560K",
+    "SMG"
+   ],
+   "pos": 62
   },
   {
    "weapon": "Thompson SMG",
